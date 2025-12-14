@@ -1,0 +1,2 @@
+# Design-a-project-to-print-number-pattern-based-on-user-choice.
+This project designs a menu-driven C program that allows the user to generate different number patterns based on their choice.The user selects a pattern type and specifies the number of rows.Using functions, loops, and switch-case, the program prints patterns such as triangles and pyramids, helping to improve logical thinking and programming skills
